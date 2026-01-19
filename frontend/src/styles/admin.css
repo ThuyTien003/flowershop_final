@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn {
+  @apply px-3 py-2 rounded-md text-sm font-semibold transition-colors duration-200 inline-flex items-center justify-center;
+}
+
+.btn-green {
+  @apply bg-brand text-white hover:bg-brand-dark;
+}
+
+.btn-gray {
+  @apply bg-gray-100 text-gray-800 border border-gray-300 hover:bg-gray-200;
+}
+
+.btn-red {
+  @apply bg-red-600 text-white hover:bg-red-700;
+}
+
+.spinner {
+  @apply inline-block w-5 h-5 border-2 border-t-transparent border-white rounded-full animate-spin;
+}
+
+.admin-card {
+  @apply bg-white shadow-md rounded-xl p-4 border border-gray-100;
+}
+
+.admin-card-title {
+  @apply font-semibold text-gray-800 text-base mb-3;
+}
+
+.admin-table {
+  @apply w-full border-collapse text-sm;
+}
+.admin-table th {
+  @apply bg-gray-100 text-left font-semibold text-gray-700 p-2 border-b border-gray-200;
+}
+.admin-table td {
+  @apply p-2 border-b border-gray-100 text-gray-800;
+}
+
+.admin-pagination {
+  @apply flex justify-between items-center p-3;
+}
+
+.admin-input {
+  @apply border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand;
+}
+.admin-select {
+  @apply border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand;
+}
+
+@media (max-width: 768px) {
+  .admin-card {
+    @apply p-3;
+  }
+  .btn {
+    @apply w-full text-center;
+  }
+  .admin-table {
+    @apply text-xs;
+  }
+  .admin-table th,
+  .admin-table td {
+    @apply px-1 py-2;
+  }
+}
